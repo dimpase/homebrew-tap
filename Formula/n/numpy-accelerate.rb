@@ -1,21 +1,15 @@
 class NumpyAccelerate < Formula
   desc "NumPy with Apple Accelerate for Python"
   homepage "https://numpy.org/"
-  version "2.5.3"
+  version "2.5.5"
   license "BSD-3-Clause"
 
   if Homebrew::SimulateSystem.current_arch == :arm
-    url "https://files.pythonhosted.org/packages/94/75/4640d2d6e4b64a049e48425a82728a41ef4adb61332d2cba68055774878b/numpy-2.5.3-cp314-cp314-macosx_14_0_arm64.whl", using: :nounzip
-    sha256 "adc1ada2662f8a5f960b8a10d9986897e7499ef07e06d4cfe7197f8cce923c07"
+    url "https://files.pythonhosted.org/packages/4c/e1/016c3d9c9c6e5a457d615cfbcf6bcd01a4cabde82c639776be23365186c1/numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl", using: :nounzip
+    sha256 "229743571f901a082f031f511dc4f926b4b4a714075d98b1ff2af62d836365ac"
   else
-    url "https://files.pythonhosted.org/packages/96/cd/625b57ae33d4ca560f32cc0b47b4a5922146d9beb998ddf773900d440a73/numpy-2.5.3-cp314-cp314-macosx_14_0_x86_64.whl", using: :nounzip
-    sha256 "54a115e5a73b8fc44f0cebef486365a1894b5c9760685d4558b72b7c3eb846e0"
-  end
-
-  bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/numpy-accelerate-2.5.3"
-    rebuild 2
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "82d194c54c77d0b0c6fc101da8b1a76355936e43c47bbea5b18a223d35729839"
+    url "https://files.pythonhosted.org/packages/12/7f/f2369b42edb1a32a7f048c2126e6ab5b8bc527308ce9eb6e680ad9c3d2e7/numpy-2.5.5-cp314-cp314-macosx_14_0_x86_64.whl", using: :nounzip
+    sha256 "1c24be6a82f5f257afc4dbefde4c3b56dee02146dfed2be2811940e79576b237"
   end
 
   depends_on "python@3.13" => [:build, :test]
@@ -26,14 +20,14 @@ class NumpyAccelerate < Formula
 
     # The main download is for Python 3.14; this resource supplies Python 3.13.
     resource "NumPy" do
-      version "2.5.3"
+      version "2.5.5"
       on_arm do
-        url "https://files.pythonhosted.org/packages/ab/2a/98282aa5b8f58b1157d440bb6282eed47e3632a5de53a714fbab17e659fe/numpy-2.5.3-cp313-cp313-macosx_14_0_arm64.whl", using: :nounzip
-        sha256 "f9a2353b37a1a9e78fd82b27ad7e2a32a2d036604d18f02b05e3136c62ca3b09"
+        url "https://files.pythonhosted.org/packages/03/bd/a1a721ab8da5632c811caf56b7735646a440eddbbf6e57817ae1a900c9c9/numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl", using: :nounzip
+        sha256 "e0cf407a83118faf0463ade48a4533982f1737c7c58aac29e08855f7d9ad2977"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/a1/f9/b6533d777be9d6ffd29dc1be0867e563e6e8cc9a220ff1b716adc317f060/numpy-2.5.3-cp313-cp313-macosx_14_0_x86_64.whl", using: :nounzip
-        sha256 "ccbc4665079665c3cf3bab4db9f6b095370cd6437d66be549b6c2a1fd19e1958"
+        url "https://files.pythonhosted.org/packages/9c/63/eb5311935b313926d9127ec59632cc74bdf1fa815089fba4dbee9c6dd90c/numpy-2.5.5-cp313-cp313-macosx_14_0_x86_64.whl", using: :nounzip
+        sha256 "ac910558645a4b006f70596b450712b8564730c1b2ac10291fcedd656d321ec0"
       end
     end
   end

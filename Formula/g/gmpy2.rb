@@ -1,16 +1,9 @@
 class Gmpy2 < Formula
   desc "Python interface to GMP, MPFR, and MPC"
   homepage "https://github.com/gmpy2/gmpy2"
-  url "https://files.pythonhosted.org/packages/03/47/5c59682cd4d94291382f447dbe1f6229c8b8a144aa85d32d38ecaf8cfb73/gmpy2-2.3.1.tar.gz"
-  sha256 "313f35e9fe6b9ddf72759b14dac25166fe5757c970403e4bbf87a70ab2be07df"
+  url "https://files.pythonhosted.org/packages/0b/3d/1c648af871024438207d5a017fb3f0ebc6da6b59bb9ff6f5047464a3192d/gmpy2-2.3.2.tar.gz"
+  sha256 "f20b7e2f8fd16f8d6846bb5b73359c3cc5aa41ec5cf266321d362f547c8fd097"
   license "LGPL-3.0-or-later"
-
-  bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/gmpy2-2.3.1"
-    sha256 cellar: :any, arm64_tahoe:  "78862ac08597d7c38a93eded13d2820df199307d4601990e84e94bfd92c4452b"
-    sha256               arm64_linux:  "f89752a64e8738228c30c67d40766bd95c819e91918114c5b5437aed5bae43e8"
-    sha256               x86_64_linux: "c06de45feebbac19bc66554368927a1c0773b8bea4b4c82acf5ef6c6483eca03"
-  end
 
   depends_on "python@3.13" => [:build, :test]
   depends_on "python@3.14" => [:build, :test]
