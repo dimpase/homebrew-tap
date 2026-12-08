@@ -85,7 +85,7 @@ bottle releases.
 
 ### SageMath and Python packages
 
-* [sagemath](Formula/s/sagemath.rb) [11.0.beta6_2](https://github.com/dimpase/homebrew-tap/releases/tag/sagemath-11.0.beta6_2) — Sagelib, the Sage command and Jupyter kernel.
+* [sagemath](Formula/s/sagemath.rb) [11.0.rc0](https://github.com/dimpase/homebrew-tap/releases/tag/sagemath-11.0.rc0) — Sagelib, the Sage command and Jupyter kernel.
 * [sagemath-deps](Formula/s/sagemath-deps.rb) [11.0.rc0](https://github.com/dimpase/homebrew-tap/releases/tag/sagemath-deps-11.0.rc0) — Native and Python dependencies for Sage and development venvs.
 * [sagemath-docbuild-deps](Formula/s/sagemath-docbuild-deps.rb) [11.0.beta6_1](https://github.com/dimpase/homebrew-tap/releases/tag/sagemath-docbuild-deps-11.0.beta6_1) — Additional dependencies for building Sage HTML documentation, including themes and offline MathJax.
 * [sagemath-doc](Formula/s/sagemath-doc.rb) [11.0.beta6](https://github.com/dimpase/homebrew-tap/releases/tag/sagemath-doc-11.0.beta6) — Prebuilt Sage HTML documentation.

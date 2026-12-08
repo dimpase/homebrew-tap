@@ -1,17 +1,9 @@
 class Sagemath < Formula
   desc "Open source mathematics software"
   homepage "https://www.sagemath.org"
-  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.beta6.tar.gz"
-  sha256 "bb767ddc886d29f036ba56b8a92e238e316b37baa5b3f96fc6d2f9108a1827e1"
+  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.rc0.tar.gz"
+  sha256 "e0f54ba1b313df11681911b1d1f2e5797f0f691212f8a0092a012f8bd8ddeba8"
   license "GPL-2.0-or-later"
-  revision 3
-
-  bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-11.0.beta6_3"
-    sha256 cellar: :any, arm64_tahoe:  "8afaf6ebf750ad5b242e3078c5bf8d45de89f24ea42b2a4e5d6708c202df1fe2"
-    sha256               arm64_linux:  "70869ae4f713696e2cadf38ce7bf1b52d509d5a236b5defaf36230c22c985a2c"
-    sha256               x86_64_linux: "f61368a4db95ba568da8968c7a5ca2b41f49fc7f6bf634210ccc64ec19fe233f"
-  end
 
   depends_on "cmake" => :build
   depends_on "meson" => :build
@@ -97,8 +89,7 @@ class Sagemath < Formula
     ENV["PARI_DIR"] = formula_opt_prefix("pari")
     ENV["BOOST_ROOT"] = formula_opt_prefix("boost")
 
-    # Core PARI headers require POSIX sigjmp_buf in the Meson version probe.
-    setup_args = ["-Dc_std=gnu17", "-Dbuild-docs=false", "-Ddefer_feature_checks=true", "--wrap-mode=nofallback"]
+    setup_args = ["-Dbuild-docs=false", "-Ddefer_feature_checks=true", "--wrap-mode=nofallback"]
     %w[bliss brial coxeter3 eclib libbraiding libhomfly mcqd meataxe rankwidth sirocco tdlib].each do |feature|
       setup_args << "-D#{feature}=enabled"
     end
