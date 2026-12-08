@@ -92,10 +92,10 @@ bottle releases.
 * [cvxopt](Formula/c/cvxopt.rb) [1.3.3](https://github.com/dimpase/homebrew-tap/releases/tag/cvxopt-1.3.3) — Convex optimization.
 * [cypari2](Formula/c/cypari2.rb) [2.2.9](https://github.com/dimpase/homebrew-tap/releases/tag/cypari2-2.2.9) — Python interface to PARI/GP.
 * [cysignals](Formula/c/cysignals.rb) [1.13.1](https://github.com/dimpase/homebrew-tap/releases/tag/cysignals-1.13.1) — Signal handling for Cython.
-* [gmpy2](Formula/g/gmpy2.rb) [2.3.1](https://github.com/dimpase/homebrew-tap/releases/tag/gmpy2-2.3.1) — Python interface to GMP, MPFR and MPC.
+* [gmpy2](Formula/g/gmpy2.rb) [2.3.2](https://github.com/dimpase/homebrew-tap/releases/tag/gmpy2-2.3.2) — Python interface to GMP, MPFR and MPC.
 * [matplotlib-accelerate](Formula/m/matplotlib-accelerate.rb) [3.11.2_2](https://github.com/dimpase/homebrew-tap/releases/tag/matplotlib-accelerate-3.11.2_2) — Matplotlib with Accelerate on macOS and OpenBLAS on Linux.
-* [numpy-accelerate](Formula/n/numpy-accelerate.rb) [2.5.3](https://github.com/dimpase/homebrew-tap/releases/tag/numpy-accelerate-2.5.3) — NumPy with Apple Accelerate (macOS).
-* [pillow-python313](Formula/p/pillow-python313.rb) [12.3.0](https://github.com/dimpase/homebrew-tap/releases/tag/pillow-python313-12.3.0) — Pillow for Python 3.13.
+* [numpy-accelerate](Formula/n/numpy-accelerate.rb) [2.5.5](https://github.com/dimpase/homebrew-tap/releases/tag/numpy-accelerate-2.5.5) — NumPy with Apple Accelerate (macOS).
+* [pillow-python313](Formula/p/pillow-python313.rb) [13.0.0](https://github.com/dimpase/homebrew-tap/releases/tag/pillow-python313-13.0.0) — Pillow for Python 3.13.
 * [pplpy](Formula/p/pplpy.rb) [0.10.0](https://github.com/dimpase/homebrew-tap/releases/tag/pplpy-0.10.0) — Python interface to the Parma Polyhedra Library.
 * [scipy-accelerate](Formula/s/scipy-accelerate.rb) [1.18.1](https://github.com/dimpase/homebrew-tap/releases/tag/scipy-accelerate-1.18.1) — SciPy with Apple Accelerate (macOS).
 

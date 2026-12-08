@@ -1,17 +1,10 @@
 class PillowPython313 < Formula
   desc "Python Imaging Library for Python 3.13"
   homepage "https://python-pillow.github.io/"
-  url "https://files.pythonhosted.org/packages/1c/3d/bb7fca845737cf9d7dbde16ed1843984665ff2e0a518f5db43e77ec540b9/pillow-12.3.0.tar.gz"
-  sha256 "3b8182a766685eaa002637e28b4ec8d6b18819a0c71f579bf0dbaa5830297cce"
+  url "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz"
+  sha256 "cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510"
   license "MIT-CMU"
   head "https://github.com/python-pillow/Pillow.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/pillow-python313-12.3.0"
-    sha256 cellar: :any, arm64_tahoe:  "e42ab06e42d21e6963f7ef684f056ca0c318536e55d61a53a2ae35715546d020"
-    sha256               arm64_linux:  "45e83f7ff61563e24dec7c987fc3221d5f7d0843ed07e9daff2a9c37c8c319bf"
-    sha256               x86_64_linux: "e05c21e393bf28077fcddaeae6d42b76b03b5686d6b68a1d1f669705b4799eb5"
-  end
 
   depends_on "cmake" => :build
   depends_on "ninja" => :build
