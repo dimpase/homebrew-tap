@@ -78,6 +78,7 @@ class SagemathDeps < Formula
   depends_on "pillow" => :no_linkage
   depends_on "pkgconf"
   depends_on "ppl"
+  depends_on "primecount"
   depends_on "pybind11"
   depends_on "python@3.14"
   depends_on "qhull"
@@ -92,7 +93,6 @@ class SagemathDeps < Formula
     depends_on "dimpase/tap/pillow-python313" => :no_linkage
     depends_on "dimpase/tap/scipy-accelerate"
     depends_on macos: :sonoma
-    depends_on "primecount"
     depends_on "python@3.13"
 
     resource "appnope" do
@@ -103,7 +103,6 @@ class SagemathDeps < Formula
 
   on_linux do
     depends_on "binutils"
-    depends_on "dimpase/tap/primecount-portable"
     depends_on "numpy"
     depends_on "openblas"
     depends_on "patchelf"
