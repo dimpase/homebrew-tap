@@ -6,6 +6,13 @@ class SagemathDeps < Formula
   license "GPL-2.0-or-later"
   revision 1
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-deps-11.0.beta8_1"
+    sha256 cellar: :any, arm64_tahoe:  "b61ffc3d50cae5e9e02dfdb19918eb02331262403b021c8e919d8ed304d88c23"
+    sha256 cellar: :any, arm64_linux:  "a2daff0b6b26853682408fd591dd8815d082f2c56e24cf7b86e2b7cddc334b8e"
+    sha256 cellar: :any, x86_64_linux: "7d8e270d6cb37005b7cec06ba19366870cf24f1997d9edffb7e3a683decadb86"
+  end
+
   # Keep build tools installed when this dependency environment is bottled.
   # They are also needed to build sagelib separately from a checkout.
   depends_on "bdw-gc"

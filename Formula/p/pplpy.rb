@@ -5,6 +5,13 @@ class Pplpy < Formula
   sha256 "edc53c9bc59a5de51eff05ea752d08d5152b50700576eb1f59ce1e2d7d35917e"
   license "GPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/pplpy-0.10.0"
+    sha256 cellar: :any, arm64_tahoe:  "79fe7a655087499529e2c901e81a6eb49e53b181df0e885b8b9d636d9bc5a3b0"
+    sha256 cellar: :any, arm64_linux:  "0e79694a082a7c770bb47ce9bfc70a3282c14f5d1a2203f7afe6797065e37376"
+    sha256 cellar: :any, x86_64_linux: "f62f747871f993e31c87764a42daa8800e5d335b8bd07f0e71cbdaeaee366a02"
+  end
+
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
