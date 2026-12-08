@@ -4,6 +4,11 @@ class NumpyAccelerate < Formula
   version "2.5.5"
   license "BSD-3-Clause"
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/numpy-accelerate-2.5.5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "fbff49005d91882494f62501b2a83a82a975657d3ab62ea477c2ca0c424b42e9"
+  end
+
   if Homebrew::SimulateSystem.current_arch == :arm
     url "https://files.pythonhosted.org/packages/4c/e1/016c3d9c9c6e5a457d615cfbcf6bcd01a4cabde82c639776be23365186c1/numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl", using: :nounzip
     sha256 "229743571f901a082f031f511dc4f926b4b4a714075d98b1ff2af62d836365ac"
