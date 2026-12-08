@@ -5,6 +5,13 @@ class Gmpy2 < Formula
   sha256 "f20b7e2f8fd16f8d6846bb5b73359c3cc5aa41ec5cf266321d362f547c8fd097"
   license "LGPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/gmpy2-2.3.2"
+    sha256 cellar: :any, arm64_tahoe:  "360150921ecbdb49b4a46c59bf53088b8f76a20e29fc6c7b90191f9de72f1559"
+    sha256               arm64_linux:  "83f28aa653cd067ae3b3502adaf655cd0cc62196e61c5574d6ea52ef90827984"
+    sha256               x86_64_linux: "970d6045af4003555420f2da5c31f640e91a37b389bb3879d54dca847434d0f9"
+  end
+
   depends_on "python@3.13" => [:build, :test]
   depends_on "python@3.14" => [:build, :test]
   depends_on "gmp"
