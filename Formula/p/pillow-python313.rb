@@ -6,6 +6,13 @@ class PillowPython313 < Formula
   license "MIT-CMU"
   head "https://github.com/python-pillow/Pillow.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/pillow-python313-13.0.0"
+    sha256 cellar: :any, arm64_tahoe:  "1fa7891e5ba8cc03efd4c92d390e3d66f7495c94703c4510377ab7f92be4bd80"
+    sha256               arm64_linux:  "a96411aeadfa16bb674728aec010574a3c2150ea76df295c44c1995b46755c91"
+    sha256               x86_64_linux: "c43f44babf6979fbfaba19e7267a186c74e2291b5a314613319b50142848133b"
+  end
+
   depends_on "cmake" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
