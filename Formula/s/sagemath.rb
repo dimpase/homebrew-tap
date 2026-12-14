@@ -5,6 +5,13 @@ class Sagemath < Formula
   sha256 "3b49626a8b87efb04a1dea5cc717804b8e245d959f1f8811f0cfe309cd914fee"
   license "GPL-2.0-or-later"
 
+  bottle do
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-11.0.rc1"
+    sha256 cellar: :any, arm64_tahoe:  "170d1b30116339c7af224ebd3adfc291f480048a7583e819216171e284f9d3f9"
+    sha256 cellar: :any, arm64_linux:  "2a97d77d499b3a0595d0c872a8f6b7500d9589bcfe9437c05f073cad6663014b"
+    sha256 cellar: :any, x86_64_linux: "1779a9f4d533b3aa1b8a4ccc6c58df79ce575ae321d560f2ac6797d30369ef1c"
+  end
+
   depends_on "cmake" => :build
   depends_on "meson" => :build
   depends_on "ninja" => :build
