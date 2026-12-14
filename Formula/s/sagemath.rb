@@ -1,16 +1,9 @@
 class Sagemath < Formula
   desc "Open source mathematics software"
   homepage "https://www.sagemath.org"
-  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.rc0.tar.gz"
-  sha256 "e0f54ba1b313df11681911b1d1f2e5797f0f691212f8a0092a012f8bd8ddeba8"
+  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.rc1.tar.gz"
+  sha256 "3b49626a8b87efb04a1dea5cc717804b8e245d959f1f8811f0cfe309cd914fee"
   license "GPL-2.0-or-later"
-
-  bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-11.0.rc0"
-    sha256 cellar: :any, arm64_tahoe:  "cbc6ba938fa167d043ac7a4c56fbac6483ee36176bb3ed533e6ad156ae8963ff"
-    sha256 cellar: :any, arm64_linux:  "26c74a9c0f610c2211b7a64def3c319417568e0196371536578d745c58df3d41"
-    sha256 cellar: :any, x86_64_linux: "90f95dd3b09432c5cd4985ef84cb9510909d5ebdbdce2de0e0560ea25bb255f0"
-  end
 
   depends_on "cmake" => :build
   depends_on "meson" => :build
