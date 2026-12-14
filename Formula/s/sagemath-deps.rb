@@ -1,15 +1,15 @@
 class SagemathDeps < Formula
   desc "Native and Python dependencies for building and running SageMath"
   homepage "https://www.sagemath.org"
-  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.rc0.tar.gz"
-  sha256 "e0f54ba1b313df11681911b1d1f2e5797f0f691212f8a0092a012f8bd8ddeba8"
+  url "https://github.com/sagemath/sage/archive/refs/tags/11.0.rc1.tar.gz"
+  sha256 "3b49626a8b87efb04a1dea5cc717804b8e245d959f1f8811f0cfe309cd914fee"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-deps-11.0.rc0"
-    sha256 cellar: :any, arm64_tahoe:  "4d689337dc1dfa1274e358af5ba37b0dc284ce11af90d49158cb5ed7e162fbef"
-    sha256 cellar: :any, arm64_linux:  "6ab500722fab5b0d02f8f9a6f4ea6761bc3cf51455f5583abd8d722e6693eacc"
-    sha256 cellar: :any, x86_64_linux: "eddb195e3bc531e84f327a35814b19824e4841e35c17e49f8326bfa4f38c33a1"
+    root_url "https://github.com/dimpase/homebrew-tap/releases/download/sagemath-deps-11.0.rc1"
+    sha256 cellar: :any, arm64_tahoe:  "43304ab6d58670f990899fd410ba535d5c3e8944537231649a5ef975c7517894"
+    sha256 cellar: :any, arm64_linux:  "9a03cc5c3a0387728d87893941e866038163c020760c0bfdb1e91748a7255ff4"
+    sha256 cellar: :any, x86_64_linux: "70fdd137b7d17a1f80cd6bb8e7aa83059c29cde43714aec16ae10970fe0d0552"
   end
 
   # Keep build tools installed when this dependency environment is bottled.
